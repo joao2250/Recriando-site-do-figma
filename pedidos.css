@@ -1,0 +1,130 @@
+:root {
+    --primary-color: #00796b;
+    --accent-color: #004d40;
+    --background-light: #f4fdfb;
+    --card-bg: #ffffff;
+    --text-dark: #111111;
+    --border-color: #e0f2f1;
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+body {
+    background-color: var(--background-light);
+    color: var(--text-dark);
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+.content-container {
+    flex: 1;
+    max-width: 1200px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 40px 5%;
+}
+.main-header {
+    background-color: var(--card-bg);
+    border-bottom: 2px solid var(--border-color);
+    padding: 15px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: var(--primary-color);
+}
+.nav-menu {
+    display: flex;
+    gap: 15px;
+}
+.nav-link {
+    text-decoration: none;
+    color: var(--text-dark);
+    font-weight: 500;
+    padding: 5px 8px;
+}
+.header-actions {
+    display: flex;
+    gap: 15px;
+}
+.header-actions i {
+    font-size: 20px;
+    color: var(--primary-color);
+}
+.page-title {
+    margin-bottom: 30px;
+    color: var(--accent-color);
+}
+.pedidos-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.card-pedido {
+    background: var(--card-bg);
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+}
+.pedido-header-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+    gap: 15px;
+    background-color: #f9fbfb;
+    padding: 15px 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+.pedido-header-grid .label {
+    display: block;
+    font-size: 11px;
+    color: #666;
+}
+.status-badge {
+    padding: 4px 10px;
+    border-radius: 20px;
+    font-size: 13px;
+    background-color: #e3f2fd;
+    color: #0d47a1;
+    width: fit-content;
+}
+.pedido-corpo-grid {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: 20px;
+    padding: 20px;
+    align-items: center;
+}
+.pedido-corpo-grid img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+.main-footer {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 40px 5%;
+    margin-top: 40px;
+}
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 30px;
+}
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.footer-links a {
+    color: #e0f2f1;
+    text-decoration: none;
+}

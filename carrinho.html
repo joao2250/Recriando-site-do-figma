@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho de Compras - Prime Kicks</title>
+    <link rel="stylesheet" href="carrinho.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">Prime Kicks</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Início</a>
+            <a href="produtos.html" class="nav-link">Produtos</a>
+            <a href="quem-somos.html" class="nav-link">Quem Somos</a>
+            <a href="ia-atendente.html" class="nav-link">Atendente IA</a>
+            <a href="contato.html" class="nav-link">Contato</a>
+        </nav>
+        <div class="header-actions">
+            <a href="cadastro.html" style="color: inherit;"><i class="fas fa-user"></i></a>
+            <a href="curtidos.html" style="color: inherit;"><i class="fas fa-heart"></i></a>
+            <a href="carrinho.html" style="color: inherit;"><i class="fas fa-shopping-cart"></i></a>
+            <a href="pedidos.html" style="color: inherit;"><i class="fas fa-box"></i></a>
+        </div>
+    </header>
+
+    <main class="content-container">
+        <h2 class="page-title"><i class="fas fa-shopping-cart"></i> O Teu Carrinho</h2>
+        <div class="carrinho-grid">
+            <div class="itens-lista">
+                <div class="item-carrinho">
+                    <img src="img/Adidas Campus Vermelho.png" alt="Sapatilha">
+                    <div class="item-info">
+                        <h3>Adidas Campus 00s Vermelho</h3>
+                        <p>Tamanho: 42</p>
+                    </div>
+                    <div class="quantity-control">
+                        <button class="btn-qty">-</button>
+                        <input type="number" value="1" min="1">
+                        <button class="btn-qty">+</button>
+                    </div>
+                    <div class="item-total">699,99 R$</div>
+                    <button class="btn-remove"><i class="fas fa-trash"></i></button>
+                </div>
+            </div>
+
+            <aside class="resumo-box">
+                <h3>Resumo do Pedido</h3>
+                <div class="resumo-linha"><span>Subtotal</span><span>699,99 R$</span></div>
+                <div class="resumo-linha"><span>Portes de Envio</span><span style="color: var(--primary-color); font-weight: bold;">Grátis</span></div>
+                <hr style="border: 0; border-top: 1px solid var(--border-color); margin: 15px 0;">
+                <div class="resumo-linha" style="font-weight: bold; font-size: 20px;"><span>Total</span><span>699,99 R$</span></div>
+                <button class="btn-finalizar">Finalizar Compra</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div>
+                <h3><i class="fa-solid fa-bag-shopping"></i> Prime Kicks</h3>
+                <p>&copy; 2026 Logotipo. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Links Rápidos</h3>
+                <a href="index.html">Início</a>
+                <a href="produtos.html">Produtos</a>
+                <a href="quem-somos.html">Quem Somos</a>
+                <a href="ia-atendente.html">Atendente IA</a>
+                <a href="curtidos.html">Favoritos</a>
+            </div>
+            <div>
+                <h3>Atendimento</h3>
+                <p>Segunda a Sexta: 9h às 18h</p>
+                <p>suporte@primekicks.com</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

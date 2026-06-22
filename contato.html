@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Kicks | Contato</title>
+    <link rel="stylesheet" href="contato.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="logo"><i class="fa-solid fa-bag-shopping"></i> Prime Kicks</div>
+        <nav class="nav-menu">
+            <a href="index.html" class="nav-link">Início</a>
+            <a href="quem-somos.html" class="nav-link">Quem Somos</a>
+            <a href="produtos.html" class="nav-link">Produtos</a>
+            <a href="contato.html" class="nav-link active">Contato</a>
+            <a href="cadastro.html" class="nav-link">Cadastro</a>
+            <a href="pedidos.html" class="nav-link">Pedidos</a>
+        </nav>
+        <div class="header-actions">
+            <a href="produtos.html"><i class="fa-regular fa-heart"></i></a>
+            <a href="pedidos.html"><i class="fa-solid fa-cart-shopping"></i></a>
+        </div>
+    </header>
+
+    <main class="content-container page-padding">
+        <div class="form-container-grid">
+            <div class="info-sidebar">
+                <h3>Canais de Atendimento</h3>
+                <p><i class="fa-brands fa-whatsapp"></i> (31) 99398-4067</p>
+                <p><i class="fa-regular fa-envelope"></i> joaovictorcrc007@gmail.com</p>
+                <p><i class="fa-solid fa-location-dot"></i> Rua Turquesa, 1235 - Prado - MG</p>
+            </div>
+            <div class="form-box">
+                <h2>Envie sua mensagem</h2>
+                <form onsubmit="event.preventDefault(); alert('Mensagem enviada com sucesso!');">
+                    <label>Nome Completo</label>
+                    <input type="text" placeholder="Digite seu nome completo" required>
+                    
+                    <label>E-mail</label>
+                    <input type="email" placeholder="Digite seu E-mail" required>
+                    
+                    <label>Mensagem</label>
+                    <textarea placeholder="Digite sua mensagem aqui..." rows="4" required></textarea>
+                    
+                    <button type="submit" class="btn-primary">Enviar mensagem</button>
+                </form>
+            </div>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3><i class="fa-solid fa-bag-shopping"></i> Prime Kicks</h3>
+                <p>&copy; 2026 Logotipo. Todos os direitos reservados.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Institucional</h4>
+                <a href="quem-somos.html">Quem somos</a>
+                <a href="#">Políticas de privacidade</a>
+                <a href="#">Termos de uso</a>
+            </div>
+            <div class="footer-links">
+                <h4>Ajuda</h4>
+                <a href="contato.html">Trocas e Devoluções</a>
+                <a href="contato.html">Perguntas frequentes</a>
+                <a href="contato.html">Fale conosco</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
